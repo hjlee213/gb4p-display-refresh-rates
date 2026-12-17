@@ -32,7 +32,7 @@ BT.2020 색역, HDR Static Metadata, FreeSync/VRR(48~120Hz) 블록은 그대로 
 ## 설치
 
 ```bash
-git clone https://github.com/hajunlee213/gb4p-display-refresh-rates.git
+git clone https://github.com/hjlee213/gb4p-display-refresh-rates.git
 cd gb4p-display-refresh-rates
 sudo ./install.sh
 sudo reboot
